@@ -38,7 +38,7 @@ module PaulBunyan
     class << self
       attr_reader :action_controller_events, :action_view_events
 
-      # Register a new event for the the specified namespace this
+      # Register a new event for the specified namespace this
       # subscriber should subscribe to.
       #
       # @param event_name [Symbol] the name of the event we'll subscribe to
@@ -78,7 +78,7 @@ module PaulBunyan
     # Handle the start_processing event in the action_controller namespace
     #
     # We're only registering for this event so the default
-    # log subscribe gets booted off of it :-)
+    # log subscriber gets booted off of it :-)
     action_controller_event def start_processing(event)
       return
     end
